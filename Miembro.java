@@ -7,8 +7,13 @@ public class Miembro {
         this.rol = rol;
     }
 
-    public String getNombre() { return nombre; }
-    public String getRol() { return rol; }
+    public String getNombre() {
+        return nombre;
+    }
+
+    public String getRol() {
+        return rol;
+    }
 
     @Override
     public String toString() {
