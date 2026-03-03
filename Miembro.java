@@ -1,0 +1,17 @@
+public class Miembro {
+    private String nombre;
+    private String rol;
+
+    public Miembro(String nombre, String rol) {
+        this.nombre = nombre;
+        this.rol = rol;
+    }
+
+    public String getNombre() { return nombre; }
+    public String getRol() { return rol; }
+
+    @Override
+    public String toString() {
+        return nombre + " (" + rol + ")";
+    }
+}
